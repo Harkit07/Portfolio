@@ -1,9 +1,9 @@
 export const resumeData = {
   basics: {
     name: "Harkit Singh",
-    title: "Full Stack (MERN) Developer",
+    title: "Full Stack Developer (MERN)",
     summary:
-      "MERN Stack Developer who built and deployed three full-stack projects: an AI chat app containerized with Docker and Kubernetes manifests, an e-commerce web app with role-based access, and an Airbnb-style listing app with a test-gated GitHub Actions pipeline. Focused on secure authentication, clean API design, and reliable deployments.",
+      "MERN Stack Developer who built and deployed three full-stack projects: a streaming AI chat app with Docker and Kubernetes manifests, a boutique e-commerce app with role-based access, and an Airbnb-style listing app with a test-gated GitHub Actions pipeline. Focused on authentication, clean API design, and automated delivery.",
     location: "Rajasthan, India",
     email: "harkitsinghsran9584@gmail.com",
     phone: "+91-8890436710",
@@ -57,6 +57,7 @@ export const resumeData = {
       category: "DevOps & CI/CD",
       items: [
         "Docker",
+        "Docker Compose",
         "Kubernetes (manifests)",
         "NGINX Ingress",
         "GitHub Actions",
@@ -83,6 +84,8 @@ export const resumeData = {
         "MVC Architecture",
         "Role-Based Access Control",
         "Session & Token Authentication",
+        "Google OAuth",
+        "Server-Sent Events",
         "Container Orchestration",
         "Ingress Routing",
         "Responsive Design",
@@ -97,7 +100,7 @@ export const resumeData = {
       bullets: [
         "Built and deployed 3 full-stack projects across AI, e-commerce, and travel listings using the MERN stack and Node/Express/EJS.",
         "Deployed apps on Render, Vercel, and Netlify; containerized one with Docker and Kubernetes manifests (Deployments, Services, Secrets, NGINX Ingress).",
-        "Applied security practices across projects: bcrypt/bcryptjs password hashing, JWT and session auth, role-based access control, rate limiting, and secrets kept in environment variables / Kubernetes Secrets.",
+        "Applied security practices across projects: bcrypt/bcryptjs password hashing, JWT and session auth, Google OAuth, HTTP-only cookies, token blacklisting, role-based access control, rate limiting, and Kubernetes Secrets.",
         "Set up CI/CD with GitHub Actions: Docker image build-and-push for the AI Assistant, and a test-gated Jest/Supertest pipeline deploying to Vercel for Wanderlust.",
         "Solved 150+ DSA problems in Java to build a strong algorithmic problem-solving foundation.",
       ],
@@ -111,8 +114,9 @@ export const resumeData = {
       liveUrl: "https://ai-assistant-nsg8.onrender.com",
       githubUrl: "https://github.com/Harkit07/AI-Assistant.git",
       bullets: [
-        "Built a full-stack AI chat app with JWT auth, per-user conversation threads, real-time streamed replies (SSE) rendered as markdown, and conversation context (last 10 messages).",
-        "Containerized the frontend (multi-stage Nginx build) and backend with Docker; wrote Kubernetes Deployments, Services, Secrets, and NGINX Ingress manifests with path-based routing and ran them on a local cluster.",
+        "Built a full-stack chat app on NVIDIA's OpenAI-compatible API with token-by-token streaming (SSE), syntax-highlighted markdown, per-user threads, and a 10-message context window.",
+        "Added email/password and Google OAuth sign-in with bcrypt, JWT in HTTP-only cookies, and token blacklisting on logout.",
+        "Containerized both services with Docker (multi-stage Nginx frontend) and Docker Compose; wrote Kubernetes Deployments with 2 replicas each, Services, Secrets, and path-based NGINX Ingress manifests for a local cluster.",
         "Set up GitHub Actions to build and push both images to Docker Hub on every push to main.",
         "Public demo hosted on Render (frontend) and Netlify Functions (backend).",
       ],
@@ -126,8 +130,8 @@ export const resumeData = {
       bullets: [
         "Developed a full-stack store with product catalog, server-persisted cart, reviews, profiles, and admin/user roles; admin-only product management enforced on both API and UI.",
         "Built the auth flow: JWT, bcrypt hashing, OTP password reset via Nodemailer (hashed OTP, 5-minute expiry), and server-side token blacklisting on logout. Hardened the API with Helmet and rate limiting on auth routes.",
-        "Implemented signed direct-to-Cloudinary uploads with server-side ownership checks.",
-        "Improved frontend performance with React.lazy code splitting, split contexts, and React Query caching.",
+        "Implemented signed direct-to-Cloudinary image and video uploads with server-side ownership checks.",
+        "Code-split 13 pages with React.lazy and cached data with TanStack Query.",
       ],
     },
     {
@@ -137,9 +141,9 @@ export const resumeData = {
       liveUrl: "https://wanderlust-jade-sigma.vercel.app/listings",
       githubUrl: "https://github.com/Harkit07/Wanderlust.git",
       bullets: [
-        "Built an Airbnb-style listing app with full CRUD, category browsing, reviews, MapBox geocoding and maps, Cloudinary image upload, and Joi validation, following MVC structure.",
+        "Built an MVC listing app with listing CRUD, reviews, category filters, MapBox geocoding and maps, and Cloudinary uploads.",
         "Implemented bcryptjs password hashing and MongoDB-backed sessions with owner-only authorization for editing and deleting listings.",
-        "Implemented a test-gated CI/CD pipeline: GitHub Actions runs Jest and Supertest tests against a MongoDB service container, and only passing builds are deployed to Vercel via the CLI.",
+        "Set up a test-gated CI/CD pipeline: GitHub Actions runs 9 Jest/Supertest tests against a MongoDB service container, uploads a coverage report, and deploys to Vercel only if tests pass.",
       ],
     },
   ],

@@ -127,9 +127,10 @@ This makes it easy to update the site without modifying the page structure.
 
 **Tech Stack:** React, Express, MongoDB, Docker, Kubernetes, GitHub Actions
 
-- Built a full-stack AI chat app with JWT auth, per-user conversation threads, real-time streamed replies (SSE) rendered as markdown, and conversation context (last 10 messages)
+- Built a full-stack AI chat app on NVIDIA's OpenAI-compatible API with token-by-token streaming (SSE), syntax-highlighted markdown, per-user conversation threads, and a 10-message context window
+- Added email/password and Google OAuth sign-in with bcrypt, JWT in HTTP-only cookies, and token blacklisting on logout
 - Containerized frontend (multi-stage Nginx build) and backend with Docker
-- Wrote Kubernetes Deployments, Services, Secrets, and NGINX Ingress manifests with path-based routing and ran them on a local cluster
+- Wrote Kubernetes Deployments with 2 replicas each, Services, Secrets, and path-based NGINX Ingress manifests for a local cluster
 - Set up GitHub Actions to build and push both images to Docker Hub on every push to main
 - Public demo hosted on Render (frontend) and Netlify Functions (backend)
 
@@ -142,8 +143,8 @@ This makes it easy to update the site without modifying the page structure.
 - Developed a full-stack store with product catalog, server-persisted cart, reviews, profiles, and admin/user roles
 - Built JWT auth with bcrypt hashing, OTP password reset via Nodemailer (hashed OTP, 5-minute expiry), and server-side token blacklisting on logout
 - Hardened the API with Helmet and rate limiting on auth routes
-- Implemented signed direct-to-Cloudinary uploads with server-side ownership checks
-- Improved frontend performance with React.lazy code splitting, split contexts, and React Query caching
+- Implemented signed direct-to-Cloudinary image and video uploads with server-side ownership checks
+- Code-split 13 pages with React.lazy and cached data with TanStack Query
 
 🔗 [Live Demo](https://ravneetboutique.qzz.io/) · [GitHub](https://github.com/Harkit07/Boutique)
 
@@ -153,7 +154,7 @@ This makes it easy to update the site without modifying the page structure.
 
 - Built an Airbnb-style listing app with full CRUD, reviews, MapBox geocoding and maps, Cloudinary image upload, and Joi validation, following MVC structure
 - Implemented bcryptjs hashing and MongoDB-backed sessions with owner-only authorization
-- Test-gated CI/CD: GitHub Actions runs Jest and Supertest tests against a MongoDB service container, and only passing builds are deployed to Vercel via the CLI
+- Test-gated CI/CD: GitHub Actions runs 9 Jest/Supertest tests against a MongoDB service container, uploads coverage, and deploys to Vercel only if tests pass
 
 🔗 [Live Demo](https://wanderlust-jade-sigma.vercel.app/listings) · [GitHub](https://github.com/Harkit07/Wanderlust)
 
